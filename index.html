@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f6f3e9"><title>SkyCast — Weather App</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="style.css">
+</head>
+<body><main class="app">
+  <header class="topbar"><a class="brand" href="#"><span class="brand-mark">✦</span><span>SkyCast</span></a><span class="tagline">Weather made simple</span></header>
+  <section class="search-section"><form id="searchForm" class="search-box"><span class="search-icon">⌕</span><input id="cityInput" type="text" placeholder="Search for a city..." autocomplete="off" aria-label="City name"><button type="submit">Search</button></form>
+    <div class="toolbar"><button id="locationBtn" class="secondary-btn" type="button">◎ Use my location</button><span id="message" class="message" role="status">Search a city or use your location.</span></div></section>
+  <section id="weatherContent" class="weather-content" hidden>
+    <article class="current-card"><div class="current-main"><p class="eyebrow" id="countryLabel">CURRENT WEATHER</p><div class="city-title-row"><h1 id="cityName">Bishkek</h1><button id="saveCurrentBtn" class="save-btn" type="button">＋ Save city</button></div><p class="date" id="dateLabel"></p><div class="temperature-row"><span id="weatherIcon" class="weather-icon">☀</span><strong id="temperature">--°</strong></div><p id="condition" class="condition">Loading...</p><p id="feelsLike" class="feels-like">Feels like --°</p></div>
+      <div class="current-details"><div class="detail-item"><span class="detail-symbol">◉</span><div><small>Humidity</small><strong id="humidity">--%</strong></div></div><div class="detail-item"><span class="detail-symbol">↗</span><div><small>Wind speed</small><strong id="wind">-- km/h</strong></div></div><div class="detail-item"><span class="detail-symbol">☂</span><div><small>Precipitation</small><strong id="precipitation">-- mm</strong></div></div></div>
+    </article>
+    <section class="forecast-section"><div class="section-heading"><div><p class="eyebrow">PLAN AHEAD</p><h2>5-Day Forecast</h2></div><span class="forecast-note">Next days</span></div><div id="forecast" class="forecast-grid"></div></section>
+  </section>
+  <section class="utility-grid">
+    <section class="panel saved-panel"><div class="section-heading"><div><p class="eyebrow">QUICK ACCESS</p><h2>Saved cities</h2></div><span class="small-note">Stored on this device</span></div><div id="savedCities" class="saved-list"><p class="muted">Your saved cities will appear here.</p></div></section>
+    <section class="panel compare-panel"><div class="section-heading"><div><p class="eyebrow">WEATHER SIDE BY SIDE</p><h2>Compare cities</h2></div><span class="small-note">Up to 3 cities</span></div>
+      <form id="compareForm" class="compare-form"><input id="compareInput" type="text" placeholder="Add a city to compare..." aria-label="City to compare"><button type="submit">Add city</button></form>
+      <div id="compareList" class="compare-list"><p class="muted">Add cities to compare their current weather.</p></div>
+    </section>
+  </section>
+  <section id="emptyState" class="empty-state"><div class="empty-sun">☀</div><h2>Your weather, at a glance</h2><p>Search for a city to get current conditions and a five-day forecast.</p></section>
+  <footer>Weather data provided by <a href="https://open-meteo.com/" target="_blank" rel="noreferrer">Open-Meteo</a><span> · Your preferences are saved in this browser</span></footer>
+</main><script src="app.js"></script></body></html>
