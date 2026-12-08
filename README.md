@@ -7,10 +7,7 @@
 ## Ссылки на проект и дизайн
 
 - **Демо-версия:** [Добавьте ссылку после публикации на GitHub Pages]
-- **Дизайн-макет (Figma):** https://www.figma.com/design/PVYyTGfgsCVRqVaBrHL4yz
-- **SVG-макет для импорта в Figma:** `SkyCast_Figma_Updated.svg`
-
-> Чтобы открыть SVG как редактируемый макет: перетащите файл `SkyCast_Figma_Updated.svg` на страницу Figma или используйте File → Place image. После импорта элементы SVG можно разгруппировать и редактировать.
+- **Дизайн-макет (Figma):** (https://www.figma.com/design/PVYyTGfgsCVRqVaBrHL4yz/Weather-App-%E2%80%94-SkyCast?node-id=0-1&p=f&t=ZgaX8tgvnwW7H4IO-0)
 
 ---
 
